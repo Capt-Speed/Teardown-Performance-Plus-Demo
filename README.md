@@ -1,5 +1,7 @@
 # Teardown Performance+ Demo
 
+<img src="preview.jpg" width="176" alt="Teardown Performance+ Demo" align="right">
+
 **R11.4c RC4 · Beta / Dev · Windows x64 · Single-player testing**
 
 [Download the Windows ZIP](https://github.com/Capt-Speed/Teardown-Performance-Plus-Demo/releases/download/R11.4c-RC4/Teardown-Performance-Plus-Demo-R11.4c-RC4-Windows-x64.zip) · [Release notes and checksums](https://github.com/Capt-Speed/Teardown-Performance-Plus-Demo/releases/tag/R11.4c-RC4) · [Report a bug](https://github.com/Capt-Speed/Teardown-Performance-Plus-Demo/issues)
